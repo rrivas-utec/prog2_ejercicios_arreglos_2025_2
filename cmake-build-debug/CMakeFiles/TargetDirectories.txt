@@ -1,0 +1,3 @@
+C:/Users/rrivas/CLionProjects/prog2_ejercicios_arreglos_2025_2/cmake-build-debug/CMakeFiles/prog2_ejercicios_arreglos_2025_2.dir
+C:/Users/rrivas/CLionProjects/prog2_ejercicios_arreglos_2025_2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/rrivas/CLionProjects/prog2_ejercicios_arreglos_2025_2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
